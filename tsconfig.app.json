@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "module": "Preserve",
+    "target": "ES2015",
+    "lib": ["ES2015", "DOM"],
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "jsx": "react-jsx",
+    "baseUrl": ".",
+    "paths": {
+      "@/*": [
+        "./src/*"
+      ]
+    }
+    // ...
+  }
+}
